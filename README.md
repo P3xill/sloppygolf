@@ -1,5 +1,7 @@
 # Sloppygolf
 
+[Besøg Sloppygolfs hjemmeside](https://p3xill.github.io/sloppygolf/)
+
 Flap golfbolden forbi lasere og ned i hullet med færrest mulige slag. Dine rekorder gemmes på din Mac.
 
 **[Hent Sloppygolf til Mac](https://github.com/P3xill/sloppygolf/releases/latest/download/Sloppygolf.zip)** · macOS 14 eller nyere · Intel og Apple Silicon

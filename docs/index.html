@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sloppygolf – Hent gratis til Mac</title>
+  <meta name="description" content="Spil Sloppygolf gratis på Mac. Flap dig gennem 100 huller i 10 verdener fra Sahara til Mars.">
+  <meta property="og:image" content="https://p3xill.github.io/sloppygolf/img/golf.webp">
+  <meta name="theme-color" content="#30146c">
+  <link rel="icon" href="flag.svg">
+  <link rel="preload" href="fonts/jersey-10-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="flag.svg" alt="">Sloppygolf</div>
+    <nav>
+      <button data-open="courses">Se banerne</button>
+      <button data-open="install">Installation
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4.5 2.6C12 12.5 12 13 12 14m0 3v.1"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main>
+    <h1>Sloppygolf</h1>
+    <p>100 huller. 10 verdener. <span>Hvor få flaps kan du klare det på?</span></p>
+    <a class="download" href="https://github.com/P3xill/sloppygolf/releases/latest/download/Sloppygolf.zip">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="apple"><path d="M17.1.5c.1 1.3-.5 2.7-1.3 3.7-.9 1-2.2 1.8-3.6 1.7-.2-1.3.5-2.8 1.3-3.7C14.3 1.2 15.9.5 17.1.5ZM21.6 8.2a5.2 5.2 0 0 0-2.5 4.4c0 3.5 3.1 4.6 3.2 4.7-.1.2-.5 1.7-1.6 3.2-1 1.4-2 2.9-3.6 2.9-1.5 0-2.1-.9-3.9-.9-1.9 0-2.5.9-4 .9-1.6.1-2.8-1.6-3.8-3C3.3 17.5 1.7 12.2 3.8 8.6a5.9 5.9 0 0 1 5-3c1.6 0 3.1 1 4 1 .9 0 2.8-1.2 4.6-1.1.8 0 3 .3 4.2 2.7Z"/></svg>
+      Hent gratis til Mac
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 17v4h18v-4"/></svg>
+    </a>
+    <small>macOS 14+ · Intel og Apple Silicon</small>
+  </main>
+  <dialog id="courses" aria-labelledby="galleryTitle">
+    <div class="bar"><h2 id="galleryTitle">Se banerne</h2><button class="close" aria-label="Luk"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+    <select aria-label="Vælg verden"></select>
+    <img id="scene" width="1280" height="720" alt="">
+    <div class="bar controls">
+      <button id="prev" aria-label="Forrige hul"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+      <span aria-live="polite" id="position"></span>
+      <button id="next" aria-label="Næste hul"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+  </dialog>
+  <dialog id="install" aria-labelledby="installTitle">
+    <div class="bar"><h2 id="installTitle">Installation på Mac</h2><button class="close" aria-label="Luk"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+    <ol>
+      <li>Hent <a href="https://github.com/P3xill/sloppygolf/releases/latest/download/Sloppygolf.zip">Sloppygolf.zip</a> på en Mac med macOS 14 eller nyere.</li>
+      <li>Dobbeltklik på ZIP-filen, og træk Sloppygolf til <strong>Programmer</strong>.</li>
+      <li>Åbn spillet fra Programmer. Brug piletasterne til at vælge verden og Enter til at se hullerne.</li>
+    </ol>
+    <details><summary>Kan din Mac ikke bekræfte udvikleren?</summary>
+      <p>Spillet er ikke notarbekræftet af Apple. Hvis du stoler på filen, kan du efter første åbningsforsøg gå til <strong>Systemindstillinger → Anonymitet og sikkerhed → Åbn alligevel</strong>. <a href="https://support.apple.com/da-dk/102445">Læs Apples vejledning</a>.</p>
+    </details>
+    <details><summary>Hvordan får jeg nye versioner?</summary><p>Spillet søger automatisk efter opdateringer. Du kan også vælge <strong>Sloppygolf → Søg efter opdateringer…</strong> i menulinjen.</p></details>
+  </dialog>
+</body>
+</html>
