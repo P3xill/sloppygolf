@@ -1,0 +1,22 @@
+name: Offentliggør download
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag --latest \
+            --title "Sloppygolf $GITHUB_REF_NAME" \
+            --notes "Hent Sloppygolf.zip til Mac. Se installationsvejledningen på [forsiden](https://github.com/P3xill/sloppygolf#installation)." \
+            download/Sloppygolf.zip download/appcast.xml
