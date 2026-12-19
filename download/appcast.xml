@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Sloppygolf</title>
+        <sparkle:bundleIdentifier>dk.flappygolf.golftour</sparkle:bundleIdentifier>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Sat, 19 Dec 2026 22:31:53 +0000</pubDate>
+            <sparkle:version>1.0.1</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/P3xill/sloppygolf/releases/download/v1.0.1/Sloppygolf.zip" length="1590816" type="application/octet-stream" sparkle:edSignature="LetJExDl7zfps27uUWgOUsugh7jGHZ9l9tWUFYZaBgXGQxN3u51rPm5HgQSSFVL2u+fwm3e85yHYoFx1VOxiBw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: DyAfzT/eGUDGYHAT2+NCj19qjegxeoHKujl0w+82RLqDkVda7kyzqEJzNbHwQyQX4F/7jR7zgzi78oAqbOTHCA==
+length: 1127
+-->
