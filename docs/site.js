@@ -42,3 +42,7 @@ document.querySelectorAll('[data-open]').forEach(button => {
         event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
   };
 });
+// Vis vejledningen, når download starter, for macOS blokerer spillet ved første åbning.
+document.querySelector('.download').addEventListener('click', () => {
+  document.querySelector('#install').showModal();
+});

@@ -9,8 +9,8 @@ Flap golfbolden forbi lasere og ned i hullet med færrest mulige slag. Dine reko
 ## Installation
 
 1. Pak Sloppygolf.zip ud, og træk Sloppygolf til Programmer.
-2. Åbn spillet fra Programmer.
-3. Spillet er ikke notarbekræftet af Apple. Hvis macOS ikke kan bekræfte udvikleren, og du stoler på denne download, kan du efter første åbningsforsøg vælge **Systemindstillinger → Anonymitet og sikkerhed → Åbn alligevel**. [Apples vejledning](https://support.apple.com/da-dk/102445).
+2. Åbn spillet. macOS skriver, at det ikke blev åbnet, fordi spillet ikke er notarbekræftet af Apple. Klik på **OK** (Done), ikke på papirkurven.
+3. Hvis du stoler på filen, så åbn **Systemindstillinger → Anonymitet og sikkerhed** (Privacy & Security), rul ned til Sikkerhed, og klik på **Åbn alligevel** (Open Anyway). Det er kun nødvendigt første gang. [Apples vejledning](https://support.apple.com/da-dk/102445).
 
 Spillet søger automatisk efter nye versioner. Du kan også vælge **Sloppygolf → Søg efter opdateringer…** i menulinjen.
 
