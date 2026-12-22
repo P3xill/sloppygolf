@@ -27,9 +27,6 @@ dialog{background:#291451;color:white;border:3px solid #fff9db;border-radius:22p
 dialog::backdrop{background:#160730bc}
 h2{font:normal clamp(32px,5vw,54px)/.95 Jersey,monospace;color:var(--cream);margin:0}
 dialog button{width:44px;background:#ffffff1a;border-radius:50%;flex:none}
-ol{padding-left:1.4em}
-li{padding-left:.3em;margin:1em 0}
-li::marker{font-weight:800;color:var(--gold)}
 details{border-top:1px solid #ffffff40;padding:.8em 0}
 summary{font-weight:700;cursor:pointer}
 #courses{width:min(94vw,1050px,115svh)}
@@ -61,3 +58,34 @@ select{background:#40257b;border-radius:8px;width:100%;padding:.55em;font-weight
  nav{font-size:4svh}
 }
 @media(prefers-reduced-motion:reduce){.download{transition:none}}
+
+.guide-progress{display:flex;align-items:center;gap:1em;color:var(--gold);font-weight:700;margin:1em 0}
+.guide-progress progress{flex:1;min-width:0;height:10px;accent-color:var(--gold)}
+#steps h3{margin:0 0 .6em;font-size:1.3em;line-height:1.2}
+#steps p{margin:.8em 0}
+.example{background:#f3f3f8;color:#232334;border-radius:14px;padding:14px;display:grid;align-content:center;gap:6px;min-height:145px;font:500 15px/1.3 system-ui,sans-serif}
+.example strong{background:#0667d8;color:white;border-radius:7px;padding:7px 10px;font-weight:600}
+.menu>*{padding:5px 10px;font-weight:500}
+.transfer{display:flex;align-items:center;justify-content:space-evenly;font-weight:600;font-size:clamp(12px,3.5vw,16px)}
+.transfer span{display:grid;justify-items:center;gap:10px}
+.transfer img,.transfer i{width:54px;height:46px}
+.transfer i{background:linear-gradient(#69d5ff,#289aea);border-radius:5px;clip-path:polygon(0 0,38% 0,48% 12%,100% 12%,100% 100%,0 100%)}
+.alert,.security{grid-template-columns:1fr auto;align-items:center}
+.example b{grid-column:1/-1;margin-bottom:6px}
+.alert{text-align:center}
+.alert span{background:#dedee7;border-radius:7px;padding:7px}
+.alert strong{padding-inline:1.8em}
+#skipToSettings{width:auto;border-radius:0;background:none;color:var(--gold);text-decoration:underline;font-size:.92em;text-align:left}
+.guide-actions{margin:1em 0}
+.guide-actions button{width:auto;border-radius:12px;padding:0 .9em;font-weight:700}
+.guide-actions button:disabled{opacity:.45;cursor:default;color:white}
+#forward{background:var(--gold);color:var(--ink)}
+#forward:hover{background:var(--cream)}
+@media(max-width:400px){.example{font-size:13px;padding:10px}.guide-actions button{padding:0 .65em}}
+
+#downloadHelp{width:min(92vw,480px);text-align:center;padding-bottom:16px}
+#downloadHelp h2{margin-top:8px;font-size:clamp(34px,6vw,48px)}
+#downloadHelp p{margin:16px 0 24px}
+#downloadHelp button{width:100%;border-radius:12px;background:none;font-weight:700}
+#downloadHelp [data-open]{background:var(--gold);color:var(--ink);min-height:50px;margin-bottom:8px}
+#downloadHelp [data-open]:hover{background:var(--cream)}
