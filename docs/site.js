@@ -31,9 +31,12 @@ gallery.onkeydown = event => {
 document.querySelectorAll('[data-open]').forEach(button => {
   const dialog = document.getElementById(button.dataset.open);
   button.onclick = () => {
+    button.closest('dialog')?.close();
     if (dialog === gallery) showHole(index);
     dialog.showModal();
   };
+});
+document.querySelectorAll('dialog').forEach(dialog => {
   dialog.querySelector('.close').onclick = () => dialog.close();
   dialog.onclick = event => {
     if (event.target !== dialog) return;
@@ -42,7 +45,34 @@ document.querySelectorAll('[data-open]').forEach(button => {
         event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
   };
 });
-// Vis vejledningen, når download starter, for macOS blokerer spillet ved første åbning.
-document.querySelector('.download').addEventListener('click', () => {
-  document.querySelector('#install').showModal();
-});
+
+const install = document.querySelector('#install');
+const steps = install.querySelectorAll('#steps section');
+const back = install.querySelector('#back');
+const forward = install.querySelector('#forward');
+const progress = install.querySelector('progress');
+let step = 0;
+progress.max = steps.length;
+
+function showStep(n) {
+  const moveFocus = steps[step].contains(document.activeElement) ||
+    (n === 0 && document.activeElement === back);
+  step = n;
+  steps.forEach((section, i) => section.hidden = i !== step);
+  progress.value = step + 1;
+  install.querySelector('#stepCount').textContent = 'Trin ' + (step + 1) + ' af ' + steps.length;
+  back.disabled = step === 0;
+  forward.textContent = step === steps.length - 1 ? 'Færdig' : 'Næste →';
+  if (install.open) {
+    if (moveFocus) forward.focus();
+    install.scrollTop = 0;
+  }
+}
+back.onclick = () => showStep(step - 1);
+forward.onclick = () => step === steps.length - 1 ? install.close() : showStep(step + 1);
+install.querySelector('#skipToSettings').onclick = () => showStep(2);
+install.onclose = () => {
+  install.querySelectorAll('details').forEach(item => item.open = false);
+  showStep(0);
+};
+showStep(0);
