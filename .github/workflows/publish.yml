@@ -16,7 +16,13 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          cd download
+          cat windows.part-* > Sloppygolf-Windows.zip
+          sha256sum --check windows.sha256
+          unzip -tq Sloppygolf-Windows.zip
+          unzip -tq Sloppygolf.zip
+          grep -Fq "<sparkle:version>${GITHUB_REF_NAME#v}</sparkle:version>" appcast.xml
           gh release create "$GITHUB_REF_NAME" --verify-tag --latest \
             --title "Sloppygolf $GITHUB_REF_NAME" \
-            --notes "Hent Sloppygolf.zip til Mac. Se installationsvejledningen på [forsiden](https://github.com/P3xill/sloppygolf#installation)." \
-            download/Sloppygolf.zip download/appcast.xml
+            --notes "Hent Sloppygolf.zip til Mac eller Sloppygolf-Windows.zip til Windows 10/11 (x64). Se installationsvejledningen på [forsiden](https://github.com/P3xill/sloppygolf#installation)." \
+            Sloppygolf.zip Sloppygolf-Windows.zip appcast.xml
